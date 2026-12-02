@@ -1,0 +1,6 @@
+Cenario,Tempo resp. (ms),Disponibilidade (%),CPU vitima (%),Conexoes porta 80
+baseline,4.4,100.0,2.45,0.0
+syn_flood_sem_mitigacao,145.72,95.68,3.57,20.24
+syn_flood_com_mitigacao,129.76,95.93,7.97,0.0
+slowloris_sem_mitigacao,5.82,100.0,3.26,71.05
+slowloris_com_mitigacao,6.63,100.0,3.33,42.15

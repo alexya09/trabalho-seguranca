@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+__pycache__/
+*.pyc
+.DS_Store
+docs/contexto_trabalho_ddos.md
+docs/
+scripts/consolidar_resultados.py
+scripts/monitor_dos_painel_opcional.py

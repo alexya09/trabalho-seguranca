@@ -1,0 +1,16 @@
+# /etc/netplan/50-cloud-init.yaml em cada VM.
+# Interface da REDE INTERNA (intnet-dos, 10.10.10.0/24) com IP fixo.
+# Ajustar o endereco conforme a VM:
+#   ddos-victim   -> 10.10.10.10/24
+#   ddos-attacker -> 10.10.10.20/24
+#   ddos-cliente  -> 10.10.10.30/24
+# Nome real da interface confirmado com `ip a` (pode variar: enp0s3/enp0s8).
+
+network:
+  version: 2
+  ethernets:
+    enp0s3:
+      dhcp4: true
+    enp0s8:
+      addresses: [10.10.10.10/24]
+      dhcp4: no
