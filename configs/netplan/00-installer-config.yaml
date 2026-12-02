@@ -1,12 +1,6 @@
 # /etc/netplan/00-installer-config.yaml em cada VM.
 # Interface BRIDGE (internet) - nome real confirmado com `ip a` em cada VM,
 # pode variar (enp0s3 ou enp0s8 dependendo da VM/boot).
-#
-# Importante: o arquivo original do instalador tinha um bloco "match:
-# macaddress: ..." que referenciava o MAC ANTES da clonagem da VM. Como o
-# clone gera um MAC novo, isso quebrava o netplan com erro "Cannot find
-# unique matching interface". A correcao foi remover o match/macaddress/
-# set-name e deixar so o nome da interface, como abaixo.
 
 network:
   ethernets:
